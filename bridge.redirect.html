@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Domfi sign-in</title>
+</head>
+<body>
+  <p>Returning to the app…</p>
+  <script>
+    (function () {
+      var q = window.location.search || '';
+      var h = window.location.hash || '';
+      window.location.replace('domfi://oauth/' + q + h);
+    })();
+  </script>
+  <noscript>Enable JavaScript, or open the Domfi app and sign in again.</noscript>
+</body>
+</html>
